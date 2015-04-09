@@ -2,18 +2,16 @@
 
 ##Introduction##
 The PiCam system is based around the Raspberry Pi. The Pi is placed by the client, and once connected to the internet, will take frequent images and upload them to a secure server, before displaying them on a personalized webpage.
- ***
 
 ##Notice##
 This project is still in progress. Logging in and registering with the site is complete, but the image transfer has not been integrated into the current system yet.
 
 ##Security##
 The system employs a key-based authorization system, which allows the device to connect to the server without the need of entering a password at any point in the process. This means that the Pi can be fully locked down without the need for any interaction from the user.
-***
 
 ##Open Source##
 The source code for the system is fully available here on GitHub, for anyone to use and modify for their own personal needs. The MIT license has been applied to the project, so before using, please [read here](http://rem.mit-license.org/).
-***
+
 
 ##System Structure##
 ###The Raspberry Pi###
